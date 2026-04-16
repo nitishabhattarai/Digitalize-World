@@ -8,7 +8,7 @@ export default function Process() {
   return (
     <section className="py-24 px-6 bg-zinc-900 text-white rounded-[3rem] mx-4 mb-4">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
-        <h2 className="text-5xl font-bold max-w-lg tracking-tighter">How we deliver <span className="serif text-blue-400">results.</span></h2>
+        <h2 className="text-5xl font-bold max-w-lg tracking-tighter">How we deliver <span className="serif text-[#ea580c]">results.</span></h2>
         <p className="text-zinc-400 max-w-xs uppercase text-xs tracking-widest leading-loose">
           A systematic approach to growth. No fluff. Just numbers.
         </p>

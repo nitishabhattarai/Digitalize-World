@@ -104,22 +104,22 @@
 
 const audiences = [
   {
-    category: "SaaS & Tech",
-    title: "Scale Beyond Series A",
-    benefit: "We architect growth engines that turn user acquisition into a predictable science. By optimizing every stage of the funnel, we help you hit your next milestone with efficiency.",
-    metrics: "40% Lower CAC",
+    category: "Website Development",
+    title: "High-Performance Platforms",
+    benefit: "We engineer bespoke Next.js environments that serve as your 24/7 sales engine. Beyond aesthetics, we prioritize core web vitals and conversion architecture to ensure your digital foundation is built for scale.",
+    metrics: "Sub-1s Load Times",
   },
   {
-    category: "E-commerce",
-    title: "Direct-to-Consumer Mastery",
-    benefit: "From creative-first ad strategies to high-performance landing pages. We build the infrastructure that allows brands to scale from 6 to 8 figures.",
-    metrics: "4.5x Avg. ROAS",
+    category: "Search Strategy (SEO)",
+    title: "Organic Market Dominance",
+    benefit: "Moving beyond simple keywords. We execute technical audits and strategic content cycles that secure your brand's authority in search landscapes, driving high-intent traffic that actually converts.",
+    metrics: "Top 3 Rankings",
   },
   {
-    category: "B2B Enterprise",
-    title: "Precision Pipeline",
-    benefit: "Account-based marketing for complex sales cycles. We generate the high-intent conversations your sales team actually wants to have.",
-    metrics: "3x Pipeline Velocity",
+    category: "Social Media Marketing",
+    title: "Attention into Revenue",
+    benefit: "Strategy-led social presence that builds community and demand. We treat social channels as a distribution layer for your brand story, focusing on engagement metrics that lead to real-world growth.",
+    metrics: "3x Engagement Rate",
   }
 ];
 
@@ -129,17 +129,17 @@ export default function Benefits() {
       <div className="max-w-6xl mx-auto">
         <div className="flex flex-col lg:flex-row gap-20">
           
-          {/* Left Side: Sticky Content */}
+          {/* Left Side: Sticky Content - Updated to Gold/Orange Theme */}
           <div className="lg:w-1/3 lg:sticky lg:top-32 h-fit">
-            <span className="text-[10px] font-bold tracking-[0.3em] text-blue-600 uppercase mb-6 block">
+            <span className="text-[10px] font-bold tracking-[0.3em] text-[#c5a059] uppercase mb-6 block">
               Strategic Alignment
             </span>
-            <h2 className="text-4xl font-light tracking-tight text-zinc-900 mb-6 leading-tight">
-              We partner with <br />
-              <span className="serif italic">the ambitious.</span>
+            <h2 className="text-4xl font-semibold tracking-tight text-zinc-900 mb-6 leading-tight">
+              A full-stack approach <br />
+              <span className="serif italic font-normal text-[#ea580c]">to dominance.</span>
             </h2>
             <p className="text-zinc-500 text-sm leading-relaxed max-w-xs">
-              Generic strategies produce generic results. We build bespoke systems for three specific verticals.
+              We bridge the gap between technical engineering and creative marketing to build cohesive growth systems for modern businesses.
             </p>
           </div>
 
@@ -148,13 +148,13 @@ export default function Benefits() {
             {audiences.map((item, i) => (
               <div 
                 key={i} 
-                className="group relative p-10 rounded-[2rem] border border-zinc-100 bg-[#fafafa] hover:bg-white hover:border-blue-100 hover:shadow-2xl hover:shadow-blue-50/50 transition-all duration-500"
+                className="group relative p-10 rounded-[2rem] border border-zinc-100 bg-[#fdfdfc] hover:bg-white hover:border-[#c5a059]/30 hover:shadow-2xl hover:shadow-[#c5a059]/5 transition-all duration-500"
               >
                 <div className="flex justify-between items-start mb-12">
                   <span className="text-[10px] font-mono text-zinc-400 uppercase tracking-widest">
                     Vertical / 0{i + 1}
                   </span>
-                  <div className="px-3 py-1 rounded-full bg-white border border-zinc-100 text-[10px] font-bold text-blue-600 shadow-sm">
+                  <div className="px-3 py-1 rounded-full bg-white border border-[#c5a059]/20 text-[10px] font-bold text-[#c5a059] shadow-sm">
                     {item.metrics}
                   </div>
                 </div>
@@ -171,8 +171,8 @@ export default function Benefits() {
                   {item.benefit}
                 </p>
 
-                {/* Subtle Arrow Detail */}
-                <div className="mt-8 flex items-center gap-2 text-zinc-400 group-hover:text-blue-600 transition-all">
+                {/* Subtle Arrow Detail with Orange Hover */}
+                <div className="mt-8 flex items-center gap-2 text-zinc-400 group-hover:text-[#ea580c] transition-all">
                   <span className="text-[10px] font-bold uppercase tracking-widest">Explore Solutions</span>
                   <svg className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
